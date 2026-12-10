@@ -219,6 +219,22 @@
                         </execution>
                     </executions>
                 </plugin>
+                <plugin>
+                    <groupId>io.smallrye</groupId>
+                    <artifactId>smallrye-open-api-maven-plugin</artifactId>
+                    <version>4.3.5</version>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>generate-schema</goal>
+                            </goals>
+                            <configuration>
+                                <outputDirectory>${project.build.directory}/${build.finalName}/META-INF</outputDirectory>
+                                <outputFileTypeFilter>JSON</outputFileTypeFilter>
+                            </configuration>
+                        </execution>
+                    </executions>
+                </plugin>
             </plugins>
         </pluginManagement>
 
