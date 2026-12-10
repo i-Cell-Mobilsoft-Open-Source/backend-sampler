@@ -105,6 +105,21 @@
                 </plugins>
             </build>
         </profile>
+        <profile>
+            <id>openapi</id>
+            <!-- Openapi generalasa annotaciokbol. Pages-hez kell. -->
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>io.smallrye</groupId>
+                        <artifactId>smallrye-open-api-maven-plugin</artifactId>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
     </profiles>
 
 </project>

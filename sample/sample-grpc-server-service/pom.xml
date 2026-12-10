@@ -89,21 +89,4 @@
             </resource>
         </resources>
     </build>
-    <profiles>
-        <profile>
-            <id>openapi</id>
-            <!-- Openapi generalasa annotaciokbol. Release-nel van hasznalva -->
-            <activation>
-                <activeByDefault>true</activeByDefault>
-            </activation>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>io.smallrye</groupId>
-                        <artifactId>smallrye-open-api-maven-plugin</artifactId>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-    </profiles>
 </project>
